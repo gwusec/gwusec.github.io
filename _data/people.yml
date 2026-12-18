@@ -16,11 +16,6 @@ current:
     title: Associate Professor
     note: Lab Director
 
-  - name: Matthias Fassl
-    photo: 034_matthias.jpeg
-    url: https://n0g.at/
-    title: Postdoctoral Scholar
-
   - name: Smirity Kaushik
     photo: 029_smirity.jpg
     url: https://smiritykaushik.github.io/
@@ -160,7 +155,7 @@ alumni:
   - name: Rachel Gonzalez Rodriguez
     degree: MS
   - name: Cole Knie
-    degree: UH/MS
+    degree: UG/MS
   - name: Elaine Ly
     note: Now a PhD student at Northeastern
   - name: Jan Tolsdorf
@@ -168,3 +163,6 @@ alumni:
     note: Now a postdoc at MPI-SP
   - name: Collins Munyendo
     note: Now a postdoc at UC Berkeley, and soon to be faculty at National University of Singapore
+  - name: Matthias Fassl
+    degree: Postdoc
+    note: Now a Collaborateur Scientifique at EPFL
