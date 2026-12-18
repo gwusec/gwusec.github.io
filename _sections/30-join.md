@@ -11,9 +11,8 @@ joining the lab? Great! Please read below.
 
 - **Prospective PhD Students**
 
-  **I do not intend** to accept new students to my lab for Spring'26 or Fall'26 starts. You may
-  still email me to learn more, but I cannot promise I will reply. I do read (nearly) all the email
-  I receive.
+  **I intend** to accept PhD students to begin Fall'27, dependent on funding. You may email me to
+  learn more, but I cannot promise I will reply. I do read (nearly) all the email I receive.
 
 - **GW Undergraduate/Masters Students**
 
