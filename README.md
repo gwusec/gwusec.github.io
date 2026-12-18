@@ -32,8 +32,8 @@ need to rebalance rows.
 
 ### Move someone to alumni
 
-Cut their block out of `current:` and add a line to `alumni:`. Alumni entries take `degree:` and
-`note:` instead of `photo:`/`title:`/`url:`:
+Cut their block out of `current:` and add it to the top of `alumni:`, which is listed most
+recent first. Alumni entries take `degree:` and `note:` instead of `photo:`/`title:`/`url:`:
 
 ```yaml
 - name: Ada Lovelace
@@ -42,15 +42,6 @@ Cut their block out of `current:` and add a line to `alumni:`. Alumni entries ta
 ```
 
 Their photo can stay in `imgs/people/` — nothing references it anymore.
-
-### Add an external collaborator
-
-The `collaborators:` list in the same file. `affiliation:` is optional:
-
-```yaml
-- name: Grace Hopper
-  affiliation: Yale
-```
 
 ### Edit the text of a section
 
@@ -143,7 +134,7 @@ _config.yml            Site title, description, URL. Restart the server after ed
 index.html             Assembles the page by looping over _sections/. Rarely needs editing.
 _sections/             One Markdown file per section of the page.  <- most edits
 _data/
-  people.yml           Current members, external collaborators, alumni.  <- most edits
+  people.yml           Current members and alumni.  <- most edits
   carousel.yml         Homepage photo carousel.
   social.yml           Social links and lab location.
 _layouts/default.html  The <html> skeleton.

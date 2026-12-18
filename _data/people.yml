@@ -6,7 +6,6 @@
 #   url           optional personal site; omit and the name renders as plain text
 #   title         current members only, e.g. "PhD Student"
 #   note          optional; rendered in italics under the name / after the list entry
-#   affiliation   collaborators only; rendered in parentheses
 #   degree        alumni only, e.g. "UG", "MS", "PhD"
 
 current:
@@ -76,93 +75,77 @@ current:
   - name: James (Shantao) Xu
     title: MS Thesis Student
 
-collaborators:
-  - name: Michelle Mazurek
-    affiliation: UMD
-  - name: Irwin Reyes
-    affiliation: Two Six Labs
-  - name: Maximilian Golla
-    affiliation: CISPA
-  - name: Philipp Markert
-    affiliation: RUB
-  - name: Florian Farke
-    affiliation: RUB
-  - name: Peter Mayer
-    affiliation: Uni. Southern Denmark
-  - name: Dominik Wermke
-    affiliation: University of Hannover
-  - name: Mindy Tran
-    affiliation: MPI-SP
-  - name: Harshinin Sriram
-    affiliation: Paderborn
-  - name: Masood Ali
-    affiliation: UIC
-  - name: Yasmin Acar
-    affiliation: Paderborn
-
+# Most recent first: add new alumni at the top.
 alumni:
-  - name: Don Kim
-    degree: UG
-  - name: Tim Forman
-    degree: USNA/UG
-  - name: James Levy
-    degree: MS
-  - name: Darika Shaibekova
-    degree: UG/MS
-  - name: Xiaoyuan (Owen) Wu
-    degree: UG
-    note: Now a PhD student at CMU
-  - name: Hunter Dyer
-    note: Now at Microsoft
-  - name: Jinsuk Lee
-    degree: MS
-  - name: Kayla Berne
-    degree: UG
-  - name: Marlee Alvino
-    degree: UG
-  - name: David Balash
-    degree: PhD
-  - name: Ruining Yang
-    degree: MS
-    note: Now a PhD student at SUNY Stony Brook
-  - name: Miles Grant
-    degree: UG
-  - name: Eddie Cosak
-    degree: UG
-  - name: Daniel Fisher
-    degree: UG
-  - name: Victoria Hennemann
-    degree: UG
-  - name: Evan Fries
-    degree: UG
-  - name: Alvin Isaacs
-    degree: UG
-  - name: Leo Phan
-    degree: UG
-  - name: Viraj Prakash
-    degree: UG
-  - name: Tanim Khan
-    degree: UG
-  - name: Elena Korkes
-    degree: UG/MS
-  - name: Lucy Simko
-    degree: PostDoc
-    note: Now an assistant professor at Barnard College
-  - name: Ilinca Hirtopanu
-    degree: UG
-  - name: Faris Jiwad
-    degree: UG
-  - name: Rachel Gonzalez Rodriguez
-    degree: MS
-  - name: Cole Knie
-    degree: UG/MS
-  - name: Elaine Ly
-    note: Now a PhD student at Northeastern
-  - name: Jan Tolsdorf
-    degree: Postdoc
-    note: Now a postdoc at MPI-SP
-  - name: Collins Munyendo
-    note: Now a postdoc at UC Berkeley, and soon to be faculty at National University of Singapore
   - name: Matthias Fassl
     degree: Postdoc
     note: Now a Collaborateur Scientifique at EPFL
+  - name: Joe Staller
+    degree: UG
+    note: Now a MS student at CMU
+  - name: Ayushi Kriplani
+    degree: UG
+  - name: Prakruthi Koteshwar
+    degree: MS
+  - name: Collins Munyendo
+    note: Now a postdoc at UC Berkeley, and soon to be faculty at National University of Singapore
+  - name: Jan Tolsdorf
+    degree: Postdoc
+    note: Now a postdoc at MPI-SP
+  - name: Elaine Ly
+    note: Now a PhD student at Northeastern
+  - name: Cole Knie
+    degree: UG/MS
+  - name: Rachel Gonzalez Rodriguez
+    degree: MS
+  - name: Faris Jiwad
+    degree: UG
+  - name: Ilinca Hirtopanu
+    degree: UG
+  - name: Lucy Simko
+    degree: PostDoc
+    note: Now an assistant professor at Barnard College
+  - name: Elena Korkes
+    degree: UG/MS
+  - name: Tanim Khan
+    degree: UG
+  - name: Viraj Prakash
+    degree: UG
+  - name: Leo Phan
+    degree: UG
+  - name: Alvin Isaacs
+    degree: UG
+  - name: Evan Fries
+    degree: UG
+  - name: Victoria Hennemann
+    degree: UG
+  - name: Daniel Fisher
+    degree: UG
+  - name: Eddie Cosak
+    degree: UG
+  - name: Miles Grant
+    degree: UG
+  - name: Ruining Yang
+    degree: MS
+    note: Now a PhD student at SUNY Stony Brook
+  - name: David Balash
+    degree: PhD
+  - name: Marlee Alvino
+    degree: UG
+  - name: Kayla Berne
+    degree: UG
+  - name: Jinsuk Lee
+    degree: MS
+  - name: Hunter Dyer
+    note: Now at Trail of Bits
+  - name: Xiaoyuan (Owen) Wu
+    degree: UG
+    note: Now a PhD student at CMU
+  - name: Darika Shaibekova
+    degree: UG/MS
+  - name: James Levy
+    degree: MS
+  - name: Tim Forman
+    degree: USNA/UG
+  - name: Don Kim
+    degree: UG
